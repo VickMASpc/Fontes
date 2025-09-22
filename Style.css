@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Caslon+Display&family=Parisienne&family=Press+Start+2P&display=swap');
+
+h1{
+    font-family: "Libre Caslon Display", serif;
+    color: white;
+}
+img{
+    height: 300px;
+    width: 300px;
+}
+#Titulo{
+    text-align: center;
+    font-family: "Island Moments", cursive;
+    color: blueviolet;
+    text-shadow: 2px 0 0 white;
+}
+p{
+    font-family: "Libre Caslon Display", serif;
+    color: white;
+    font-size: 32pt;
+    
+}
+body{
+    background-color: black;
+}
